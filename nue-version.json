@@ -1,11 +1,11 @@
 {
-    "version":  "1.1.0",
-    "message":  "업적과 이용권·칭호, 움직이는 배경용 꽃 자수 덮개가 생겼어요",
+    "version":  "1.2.0",
+    "message":  "누에끼리 인사·같이 먹기·기차놀이·같이 낮잠, 버그 수정",
     "page":  "https://dosuha.itch.io/nue",
     "messages":  {
-                     "en":  "New: achievements with tickets and titles, plus flower embroidery for live wallpapers",
-                     "ja":  "実績と券・称号、動く壁紙用の花の刺しゅうが加わりました",
-                     "zh-Hans":  "新增成就、券和称号，以及动态壁纸用的花朵刺绣遮盖",
-                     "zh-Hant":  "新增成就、票券和稱號，以及動態桌布用的花朵刺繡遮蓋"
+                     "en":  "Silkworms now greet, share food, play train and nap together, plus many fixes",
+                     "ja":  "カイコ同士のあいさつ・いっしょにごはん・汽車ごっこ・いっしょにお昼寝、不具合修正",
+                     "zh-Hans":  "蚕宝宝会互相打招呼、一起吃、排队走、一起午睡，并修复了许多问题",
+                     "zh-Hant":  "蠶寶寶會互相打招呼、一起吃、排隊走、一起午睡，並修正了許多問題"
                  }
 }
