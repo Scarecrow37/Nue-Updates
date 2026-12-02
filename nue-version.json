@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.0",
-    "message":  "나방 리본(애완 나방), 품종 이름표, 바구니에서 원하는 나방끼리 짝 맺기",
+    "version":  "1.4.0",
+    "message":  "울타리 사육장: 아이콘 칸에 울타리를 세워 순종을 지켜요, 의견 보내기",
     "page":  "https://dosuha.itch.io/nue",
     "messages":  {
-                     "en":  "Moth ribbons keep a moth by your side, breed name tags, and baskets for pairing the moths you choose",
-                     "ja":  "ガのリボンでガをそばに、品種の名札、バスケットで選んだガどうしをつがいに",
-                     "zh-Hans":  "用蛾的丝带把蛾留在身边，品种名牌，在篮子里让你选的蛾配对",
-                     "zh-Hant":  "用蛾的緞帶把蛾留在身邊，品種名牌，在籃子裡讓你選的蛾配對"
+                     "en":  "Fenced pens on your icon grid keep purebreds safe, plus Send feedback",
+                     "ja":  "アイコンのマスに柵を立てる飼育場で純系を守れます、ご意見送信も",
+                     "zh-Hans":  "在图标格子上立栅栏建饲养场，守护纯种；还有发送反馈",
+                     "zh-Hant":  "在圖示格子上立柵欄建飼養場，守護純種；還有傳送意見"
                  }
 }
