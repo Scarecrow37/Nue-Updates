@@ -1,11 +1,11 @@
 {
-    "version":  "1.2.0",
-    "message":  "누에끼리 인사·같이 먹기·기차놀이·같이 낮잠, 버그 수정",
+    "version":  "1.3.0",
+    "message":  "나방 리본(애완 나방), 품종 이름표, 바구니에서 원하는 나방끼리 짝 맺기",
     "page":  "https://dosuha.itch.io/nue",
     "messages":  {
-                     "en":  "Silkworms now greet, share food, play train and nap together, plus many fixes",
-                     "ja":  "カイコ同士のあいさつ・いっしょにごはん・汽車ごっこ・いっしょにお昼寝、不具合修正",
-                     "zh-Hans":  "蚕宝宝会互相打招呼、一起吃、排队走、一起午睡，并修复了许多问题",
-                     "zh-Hant":  "蠶寶寶會互相打招呼、一起吃、排隊走、一起午睡，並修正了許多問題"
+                     "en":  "Moth ribbons keep a moth by your side, breed name tags, and baskets for pairing the moths you choose",
+                     "ja":  "ガのリボンでガをそばに、品種の名札、バスケットで選んだガどうしをつがいに",
+                     "zh-Hans":  "用蛾的丝带把蛾留在身边，品种名牌，在篮子里让你选的蛾配对",
+                     "zh-Hant":  "用蛾的緞帶把蛾留在身邊，品種名牌，在籃子裡讓你選的蛾配對"
                  }
 }
